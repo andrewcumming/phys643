@@ -46,6 +46,7 @@ where the quantity $\mathrm{RM}$ is known as the **rotation measure**, and $\Ome
 
 
 :::{seealso} Solution
+:class: dropdown
 
 The dispersion relation is
 $$\omega^2 = c^2k^2 + {\omega_P^2\over 1\pm \Omega_c/\omega}$$
