@@ -34,10 +34,6 @@ Plugging in a value of $1\ \mathrm{pc\ cm^{-3}} = 3.086\times 10^{18}\ \mathrm{c
 :::
 
 
-
-
-
-
 ## 3. Rotation measure
 
 Consider the propagation of radio waves in the magnetized interstellar medium, assuming $\omega\gg\omega_p$ and $\omega\gg \Omega_c$. Use the cold plasma dispersion relation {eq}`eq:dispersionb` to show that left-handed and right-handed waves travelling along the magnetic field have a difference in refractive index
@@ -45,8 +41,37 @@ $$\Delta n = n_+-n_-\approx  {\omega_P^2 \Omega_c\over \omega^3},$$
 and therefore travel at different speeds.
 
 Use this to show that a linearly-polarized wave that travels a distance $d$  will rotate its angle of polarization by an amount
-$$\Delta \theta = {1\over 2}\int_0^d {d\ell\over c}{\Omega_c\omega_p^2\over \omega^2} = \mathrm{RM} \lambda^2,$$
-where the quantity $\mathrm{RM}$ is known as the **rotation measure**, and $\Omega_c$ is the cyclotron frequency based on the line-of-sight magentic field.
+$$\Delta \theta = {1\over 2}\int_0^d {d\ell\over c}{\Omega_c\omega_P^2\over \omega^2} = \mathrm{RM} \lambda^2,$$
+where the quantity $\mathrm{RM}$ is known as the **rotation measure**, and $\Omega_c$ is the cyclotron frequency based on the line-of-sight magnetic field.
+
+
+:::{seealso} Solution
+
+The dispersion relation is
+$$\omega^2 = c^2k^2 + {\omega_P^2\over 1\pm \Omega_c/\omega}$$
+so that the phase speed $v_p$ of the wave is given by
+$$v_p^2 = \left({\omega\over k}\right)^2 = c^2 + {\omega_P^2\over k^2}{1\over 1\pm \Omega_c/\omega}.$$
+The refractive index is defined as $n = c/v_p$, giving
+$$n^2 = {c^2\over v_p^2} = {1\over 1 + {\omega_P^2\over k^2c^2}(1\pm \Omega_c/\omega)^{-1}}$$
+$$\approx {1\over 1 + {\omega_P^2\over k^2c^2}(1\mp \Omega_c/\omega)}$$
+and therefore
+$$n\approx 1 - {\omega_P^2\over 2k^2c^2}\left(1\mp {\Omega_c\over \omega}\right)\approx 1 - {\omega_P^2\over 2\omega^2}\left(1\mp {\Omega_c\over \omega}\right).$$
+The two circular polarizations therefore have a difference in refractive index of
+$$\Delta n = {\omega_P^2\Omega_c\over \omega^3},$$
+as stated in the question.
+
+The two polarizations travel at different speeds, so build up a relative phase difference
+$$\Delta\phi = \int_0^d k d\ell\ {\Delta c\over c} = \int_0^d k d\ell\ {\Delta n}\approx  \int_0^d k d\ell\ {\omega_P^2\Omega_c\over\omega^3}\approx  \int_0^d {d\ell\over c}\ {\omega_P^2\Omega_c\over\omega^2}.$$
+
+Consider a linearly polarized wave as being made up of two circularly-polarized waves exactly in phase, e.g. with amplitude
+$$A = {1\over 2}(E_x + i E_y) + {1\over 2}(E_x - iE_y).$$
+Now introduce a phase difference
+$$A = {1\over 2}(E_x + i E_y)e^{i\Delta\phi/2} + {1\over 2}(E_x - iE_y)e^{-i\Delta\phi/2}$$
+$$ = E_x \cos {\Delta\phi\over 2} + E_y\sin {\Delta\phi\over 2}.$$
+The phase difference is equivalent to doing a rotation in the $x$-$y$ plane by angle $\Delta\theta = \Delta \phi/2$. Therefore we obtain the result stated in the question. Again we have a $1/\nu^2$ dependence, this time of the polarization angle.
+
+:::
+
 
 
 ## 4. Estimate $\Omega\tau$ in astrophysical environments
