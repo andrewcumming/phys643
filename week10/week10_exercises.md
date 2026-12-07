@@ -11,12 +11,27 @@ We saw in Week 1 that the rate at which magnetic energy is dissipated is $\vec{J
 ## 2. Dispersion measure
 
 Consider a pulse of radio emission that travels from a neutron star at distance $d$ to Earth. Show that the intervening plasma causes a delay in the arrival of the pulse of
-$$\Delta t\approx 3\ \mathrm{ms}\ \left({\mathrm{DM}\over \mathrm{pc\ cm^{-3}}}\right)\left({1\ \mathrm{GHz}\over \nu}\right)$$
+$$\Delta t\approx 4.15\ \mathrm{ms}\ \left({\mathrm{DM}\over \mathrm{pc\ cm^{-3}}}\right)\left({1\ \mathrm{GHz}\over \nu}\right)^2$$
 where the **dispersion measure** is
 $$\mathrm{DM} = \int_0^d d\ell\ n_e,$$
 the electron density integrated along the line of sight.
 
 Hint: use the group velocity from the cold plasma dispersion relation {eq}`eq:colddispersion`, neglect magnetic fields, and take the limit where $\omega\gg\omega_p$ (you can check whether this is a good approximation for the interstellar medium).
+
+:::{seealso} Solution
+:class: dropdown
+
+From the notes, the group velocity in the plasma is given by
+$$v_g = cn = c\left(1-{\omega_P^2\over \omega^2}\right)^{1/2},$$ so lower frequency waves travel more slowly. The travel time over the distance $d$ is given by
+$$t = \int_0^d {d\ell\over v_g} = \int_0^d {d\ell\over c} \left(1-{\omega_P^2\over\omega^2}\right)^{-1/2}.$$ For typical values of the plasma frequency in the interstellar medium, we are in the limit where $\omega\gg\omega_P$, giving
+$$t = {d\over c} + \int_0^d {d\ell\over c} {\omega_P^2\over 2\omega^2}.$$
+The plasma frequency is given by
+$$\omega_P^2 = {4\pi n_e e^2\over m_e}$$
+so the extra time delay can be written
+$$\Delta t =  \int_0^d {d\ell\over c} {1\over 2\omega^2} {4\pi n_e e^2\over m_e}$$
+$$ = {e^2\over 2\pi m_e c} {1\over \nu^2} \int_0^d d\ell\ n_e.$$
+Plugging in a value of $1\ \mathrm{pc\ cm^{-3}} = 3.086\times 10^{18}\ \mathrm{cm^{-2}}$ for the integral and $1\ \mathrm{GHz}$ for the frequency gives the prefactor of $4.15\ \mathrm{ms}$ given in the question. Note that the delay is $\propto 1/\nu^2$. 
+:::
 
 
 
